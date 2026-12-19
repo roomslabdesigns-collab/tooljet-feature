@@ -1,0 +1,44 @@
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+
+/* Dark charcoal builder theme with a blue accent */
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-app: #121316;        /* window background */
+  --color-bar: #17181c;        /* top bar, rails */
+  --color-panel: #1c1d22;      /* side panels */
+  --color-surface: #24262c;    /* inputs, cards */
+  --color-raised: #2c2e35;     /* hover */
+  --color-line: #2f3138;       /* borders */
+  --color-ink: #e8e9ed;        /* primary text */
+  --color-muted: #9a9ca6;      /* secondary text */
+  --color-faint: #6b6e78;      /* tertiary text */
+  --color-accent: #3e7bfa;     /* blue accent */
+  --color-accent-hover: #5a8ffb;
+  --color-accent-soft: #3e7bfa26;
+  --color-dev: #e0702e;        /* development env dot */
+
+  --radius-ui: 8px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-app);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Thin dark scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
