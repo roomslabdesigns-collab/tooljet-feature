@@ -2,6 +2,10 @@
 
 A front-end-only prototype of a feature idea for an AI app builder in the style of ToolJet's React builder: after the AI builds an app, the chat shows a **Ready to ship** checklist that walks you from "it works on sample data" to "it's live in Production", fixing each problem in one click.
 
+### ▶ [Try the live demo](https://roomslabdesigns-collab.github.io/tooljet-feature/)
+
+Best viewed on a desktop browser at 1280×720 or larger. Click **Reset demo** in the footer to start over.
+
 > **Concept by Thamada Ashish · not affiliated with ToolJet.**
 > The logo is a placeholder, all data is hard-coded demo data, and there is no backend and no AI. Every "AI" action is a timer.
 
@@ -182,8 +186,12 @@ Other scripts:
 
 ```bash
 npm run build     # type-check + production build into dist/
-npm run preview   # serve the production build
+npm run preview   # serve the production build at http://localhost:4173/tooljet-feature/
 ```
+
+### Deployment
+
+Every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the site and publishes `dist/` to **GitHub Pages** at https://roomslabdesigns-collab.github.io/tooljet-feature/. Production builds use the base path `/tooljet-feature/` (set in `vite.config.ts`); the dev server still runs at `/`.
 
 ---
 
